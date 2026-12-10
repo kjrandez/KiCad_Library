@@ -116,10 +116,20 @@
 				(justify bottom)
 			)
 		)
-		(symbol "AD9361BBCZ_0_0"
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "AD9361BBCZ_1_0"
 			(rectangle
-				(start -20.32 -99.06)
-				(end 20.32 99.06)
+				(start -20.32 99.06)
+				(end 20.32 -48.26)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -129,7 +139,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 12.7 180)
+				(at 25.4 53.34 180)
 				(length 5.08)
 				(name "RX2A_N"
 					(effects
@@ -147,7 +157,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 10.16 180)
+				(at 25.4 50.8 180)
 				(length 5.08)
 				(name "RX2A_P"
 					(effects
@@ -164,26 +174,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 -60.96 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "A4"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at 25.4 -27.94 180)
+				(at 25.4 15.24 180)
 				(length 5.08)
 				(name "TX_MON2"
 					(effects
@@ -200,26 +192,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 -58.42 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "A6"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin output line
-				(at 25.4 -5.08 180)
+				(at 25.4 30.48 180)
 				(length 5.08)
 				(name "TX2A_N"
 					(effects
@@ -237,7 +211,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -7.62 180)
+				(at 25.4 27.94 180)
 				(length 5.08)
 				(name "TX2A_P"
 					(effects
@@ -255,7 +229,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -10.16 180)
+				(at 25.4 22.86 180)
 				(length 5.08)
 				(name "TX2B_N"
 					(effects
@@ -273,7 +247,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -12.7 180)
+				(at 25.4 20.32 180)
 				(length 5.08)
 				(name "TX2B_P"
 					(effects
@@ -290,26 +264,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 86.36 180)
-				(length 5.08)
-				(name "VDDA1P1_TX_VCO"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "A11"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at 25.4 -17.78 180)
+				(at 25.4 10.16 180)
 				(length 5.08)
 				(name "TX_EXT_LO_IN"
 					(effects
@@ -326,44 +282,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 12.7 -104.14 90)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "B1"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 15.24 -104.14 90)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "B2"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin output line
-				(at 25.4 -45.72 180)
+				(at 25.4 -17.78 180)
 				(length 5.08)
 				(name "AUXDAC1"
 					(effects
@@ -381,7 +301,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -40.64 180)
+				(at 25.4 -12.7 180)
 				(length 5.08)
 				(name "GPO_3"
 					(effects
@@ -399,7 +319,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -38.1 180)
+				(at 25.4 -10.16 180)
 				(length 5.08)
 				(name "GPO_2"
 					(effects
@@ -417,7 +337,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -35.56 180)
+				(at 25.4 -7.62 180)
 				(length 5.08)
 				(name "GPO_1"
 					(effects
@@ -435,7 +355,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -33.02 180)
+				(at 25.4 -5.08 180)
 				(length 5.08)
 				(name "GPO_0"
 					(effects
@@ -452,98 +372,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 96.52 180)
-				(length 5.08)
-				(name "VDD_GPO"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "B8"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 78.74 180)
-				(length 5.08)
-				(name "VDDA1P3_TX_LO"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "B9"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 73.66 180)
-				(length 5.08)
-				(name "VDDA1P3_TX_VCO_LDO"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "B10"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 25.4 50.8 180)
-				(length 5.08)
-				(name "TX_VCO_LDO_OUT"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "B11"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 -63.5 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "B12"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at 25.4 0 180)
+				(at 25.4 35.56 180)
 				(length 5.08)
 				(name "RX2C_P"
 					(effects
@@ -560,26 +390,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 -55.88 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "C2"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin output line
-				(at 25.4 -48.26 180)
+				(at 25.4 -20.32 180)
 				(length 5.08)
 				(name "AUXDAC2"
 					(effects
@@ -597,7 +409,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 71.12 0)
+				(at -25.4 -45.72 0)
 				(length 5.08)
 				(name "TEST/EN"
 					(effects
@@ -615,7 +427,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 -38.1 0)
+				(at -25.4 -33.02 0)
 				(length 5.08)
 				(name "CTRL_IN0"
 					(effects
@@ -633,7 +445,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 -40.64 0)
+				(at -25.4 -35.56 0)
 				(length 5.08)
 				(name "CTRL_IN1"
 					(effects
@@ -650,116 +462,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 -66.04 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "C7"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 -68.58 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "C8"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 -71.12 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "C9"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 -76.2 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "C10"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 10.16 -104.14 90)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "C11"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 7.62 -104.14 90)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "C12"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at 25.4 2.54 180)
+				(at 25.4 38.1 180)
 				(length 5.08)
 				(name "RX2C_N"
 					(effects
@@ -776,44 +480,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 63.5 180)
-				(length 5.08)
-				(name "VDDA1P3_RX_RF"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "D2"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 60.96 180)
-				(length 5.08)
-				(name "VDDA1P3_RX_TX"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "D3"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin output line
-				(at -25.4 -50.8 0)
+				(at 25.4 -27.94 180)
 				(length 5.08)
 				(name "CTRL_OUT0"
 					(effects
@@ -831,7 +499,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 -45.72 0)
+				(at -25.4 -40.64 0)
 				(length 5.08)
 				(name "CTRL_IN3"
 					(effects
@@ -849,7 +517,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 -43.18 0)
+				(at -25.4 -38.1 0)
 				(length 5.08)
 				(name "CTRL_IN2"
 					(effects
@@ -867,7 +535,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 10.16 0)
+				(at -25.4 27.94 0)
 				(length 5.08)
 				(name "P0_D9/TX_D4_P"
 					(effects
@@ -885,7 +553,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 15.24 0)
+				(at -25.4 33.02 0)
 				(length 5.08)
 				(name "P0_D7/TX_D3_P"
 					(effects
@@ -903,7 +571,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 20.32 0)
+				(at -25.4 38.1 0)
 				(length 5.08)
 				(name "P0_D5/TX_D2_P"
 					(effects
@@ -921,7 +589,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 25.4 0)
+				(at -25.4 43.18 0)
 				(length 5.08)
 				(name "P0_D3/TX_D1_P"
 					(effects
@@ -939,7 +607,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 30.48 0)
+				(at -25.4 48.26 0)
 				(length 5.08)
 				(name "P0_D1/TX_D0_P"
 					(effects
@@ -956,26 +624,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -25.4 -78.74 0)
-				(length 5.08)
-				(name "VSSD"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "D12"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at 25.4 5.08 180)
+				(at 25.4 43.18 180)
 				(length 5.08)
 				(name "RX2B_P"
 					(effects
@@ -992,44 +642,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 76.2 180)
-				(length 5.08)
-				(name "VDDA1P3_RX_LO"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "E2"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 55.88 180)
-				(length 5.08)
-				(name "VDDA1P3_TX_LO_BUFFER"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "E3"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin output line
-				(at -25.4 -53.34 0)
+				(at 25.4 -30.48 180)
 				(length 5.08)
 				(name "CTRL_OUT1"
 					(effects
@@ -1047,7 +661,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -55.88 0)
+				(at 25.4 -33.02 180)
 				(length 5.08)
 				(name "CTRL_OUT2"
 					(effects
@@ -1065,7 +679,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -58.42 0)
+				(at 25.4 -35.56 180)
 				(length 5.08)
 				(name "CTRL_OUT3"
 					(effects
@@ -1083,7 +697,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 5.08 0)
+				(at -25.4 22.86 0)
 				(length 5.08)
 				(name "P0_D11/TX_D5_P"
 					(effects
@@ -1101,7 +715,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 12.7 0)
+				(at -25.4 30.48 0)
 				(length 5.08)
 				(name "P0_D8/TX_D4_N"
 					(effects
@@ -1119,7 +733,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 17.78 0)
+				(at -25.4 35.56 0)
 				(length 5.08)
 				(name "P0_D6/TX_D3_N"
 					(effects
@@ -1137,7 +751,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 22.86 0)
+				(at -25.4 40.64 0)
 				(length 5.08)
 				(name "P0_D4/TX_D2_N"
 					(effects
@@ -1155,7 +769,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 27.94 0)
+				(at -25.4 45.72 0)
 				(length 5.08)
 				(name "P0_D2/TX_D1_N"
 					(effects
@@ -1173,7 +787,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 33.02 0)
+				(at -25.4 50.8 0)
 				(length 5.08)
 				(name "P0_D0/TX_D0_N"
 					(effects
@@ -1191,7 +805,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 7.62 180)
+				(at 25.4 45.72 180)
 				(length 5.08)
 				(name "RX2B_N"
 					(effects
@@ -1208,44 +822,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 71.12 180)
-				(length 5.08)
-				(name "VDDA1P3_RX_VCO_LDO"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "F2"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 5.08 -104.14 90)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "F3"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin output line
-				(at -25.4 -66.04 0)
+				(at 25.4 -43.18 180)
 				(length 5.08)
 				(name "CTRL_OUT6"
 					(effects
@@ -1263,7 +841,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -63.5 0)
+				(at 25.4 -40.64 180)
 				(length 5.08)
 				(name "CTRL_OUT5"
 					(effects
@@ -1281,7 +859,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -60.96 0)
+				(at 25.4 -38.1 180)
 				(length 5.08)
 				(name "CTRL_OUT4"
 					(effects
@@ -1298,26 +876,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -25.4 -86.36 0)
-				(length 5.08)
-				(name "VSSD"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "F7"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at -25.4 7.62 0)
+				(at -25.4 25.4 0)
 				(length 5.08)
 				(name "P0_D10/TX_D5_N"
 					(effects
@@ -1334,26 +894,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -25.4 -73.66 0)
-				(length 5.08)
-				(name "VSSD"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "F9"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input clock
-				(at -25.4 50.8 0)
+				(at -25.4 73.66 0)
 				(length 5.08)
 				(name "FB_CLK_P"
 					(effects
@@ -1370,44 +912,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -25.4 -91.44 0)
-				(length 5.08)
-				(name "VSSD"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "F11"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 93.98 180)
-				(length 5.08)
-				(name "VDDD1P3_DIG"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "F12"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at 25.4 -20.32 180)
+				(at 25.4 7.62 180)
 				(length 5.08)
 				(name "RX_EXT_LO_IN"
 					(effects
@@ -1425,43 +931,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 48.26 180)
-				(length 5.08)
-				(name "RX_VCO_LDO_OUT"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "G2"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 83.82 180)
-				(length 5.08)
-				(name "VDDA1P1_RX_VCO"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "G3"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -25.4 -68.58 0)
+				(at 25.4 -45.72 180)
 				(length 5.08)
 				(name "CTRL_OUT7"
 					(effects
@@ -1479,7 +949,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 76.2 0)
+				(at -25.4 91.44 0)
 				(length 5.08)
 				(name "EN_AGC"
 					(effects
@@ -1497,7 +967,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 73.66 0)
+				(at -25.4 93.98 0)
 				(length 5.08)
 				(name "ENABLE"
 					(effects
@@ -1515,7 +985,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 -2.54 0)
+				(at -25.4 15.24 0)
 				(length 5.08)
 				(name "RX_FRAME_N"
 					(effects
@@ -1533,7 +1003,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 0 0)
+				(at -25.4 17.78 0)
 				(length 5.08)
 				(name "RX_FRAME_P"
 					(effects
@@ -1551,7 +1021,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 38.1 0)
+				(at -25.4 55.88 0)
 				(length 5.08)
 				(name "TX_FRAME_P"
 					(effects
@@ -1569,7 +1039,7 @@
 				)
 			)
 			(pin input clock
-				(at -25.4 48.26 0)
+				(at -25.4 71.12 0)
 				(length 5.08)
 				(name "FB_CLK_N"
 					(effects
@@ -1587,7 +1057,7 @@
 				)
 			)
 			(pin input clock
-				(at -25.4 58.42 0)
+				(at -25.4 78.74 0)
 				(length 5.08)
 				(name "DATA_CLK_P"
 					(effects
@@ -1604,26 +1074,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -25.4 -83.82 0)
-				(length 5.08)
-				(name "VSSD"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "G12"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at 25.4 35.56 180)
+				(at 25.4 86.36 180)
 				(length 5.08)
 				(name "RX1B_P"
 					(effects
@@ -1640,44 +1092,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 2.54 -104.14 90)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "H2"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 0 -104.14 90)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "H3"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at -25.4 78.74 0)
+				(at -25.4 60.96 0)
 				(length 5.08)
 				(name "TXNRX"
 					(effects
@@ -1695,7 +1111,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 81.28 0)
+				(at -25.4 63.5 0)
 				(length 5.08)
 				(name "SYNC_IN"
 					(effects
@@ -1712,44 +1128,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -2.54 -104.14 90)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "H6"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -25.4 -88.9 0)
-				(length 5.08)
-				(name "VSSD"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "H7"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin output line
-				(at -25.4 -33.02 0)
+				(at -25.4 -15.24 0)
 				(length 5.08)
 				(name "P1_D11/RX_D5_P"
 					(effects
@@ -1767,7 +1147,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 35.56 0)
+				(at -25.4 53.34 0)
 				(length 5.08)
 				(name "TX_FRAME_N"
 					(effects
@@ -1784,26 +1164,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -25.4 -81.28 0)
-				(length 5.08)
-				(name "VSSD"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "H10"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input clock
-				(at -25.4 55.88 0)
+				(at -25.4 76.2 0)
 				(length 5.08)
 				(name "DATA_CLK_N"
 					(effects
@@ -1820,26 +1182,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 91.44 180)
-				(length 5.08)
-				(name "VDD_INTERFACE"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "H12"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at 25.4 38.1 180)
+				(at 25.4 88.9 180)
 				(length 5.08)
 				(name "RX1B_N"
 					(effects
@@ -1856,44 +1200,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 -78.74 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "J2"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 66.04 180)
-				(length 5.08)
-				(name "VDDA1P3_RX_SYNTH"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "J3"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at -25.4 88.9 0)
+				(at -25.4 -22.86 0)
 				(length 5.08)
 				(name "SPI_DI"
 					(effects
@@ -1911,7 +1219,7 @@
 				)
 			)
 			(pin input clock
-				(at -25.4 83.82 0)
+				(at -25.4 -27.94 0)
 				(length 5.08)
 				(name "SPI_CLK"
 					(effects
@@ -1929,7 +1237,7 @@
 				)
 			)
 			(pin output clock
-				(at -25.4 43.18 0)
+				(at -25.4 68.58 0)
 				(length 5.08)
 				(name "CLK_OUT"
 					(effects
@@ -1947,7 +1255,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -30.48 0)
+				(at -25.4 -12.7 0)
 				(length 5.08)
 				(name "P1_D10/RX_D5_N"
 					(effects
@@ -1965,7 +1273,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -27.94 0)
+				(at -25.4 -10.16 0)
 				(length 5.08)
 				(name "P1_D9/RX_D4_P"
 					(effects
@@ -1983,7 +1291,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -22.86 0)
+				(at -25.4 -5.08 0)
 				(length 5.08)
 				(name "P1_D7/RX_D3_P"
 					(effects
@@ -2001,7 +1309,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -17.78 0)
+				(at -25.4 0 0)
 				(length 5.08)
 				(name "P1_D5/RX_D2_P"
 					(effects
@@ -2019,7 +1327,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -12.7 0)
+				(at -25.4 5.08 0)
 				(length 5.08)
 				(name "P1_D3/RX_D1_P"
 					(effects
@@ -2037,7 +1345,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -7.62 0)
+				(at -25.4 10.16 0)
 				(length 5.08)
 				(name "P1_D1/RX_D0_P"
 					(effects
@@ -2055,7 +1363,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 30.48 180)
+				(at 25.4 78.74 180)
 				(length 5.08)
 				(name "RX1C_P"
 					(effects
@@ -2072,62 +1380,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 -81.28 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "K2"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 68.58 180)
-				(length 5.08)
-				(name "VDDA1P3_TX_SYNTH"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "K3"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 58.42 180)
-				(length 5.08)
-				(name "VDDA1P3_BB"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "K4"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at -25.4 93.98 0)
+				(at -25.4 96.52 0)
 				(length 5.08)
 				(name "~{RESETB}"
 					(effects
@@ -2145,7 +1399,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 91.44 0)
+				(at -25.4 -20.32 0)
 				(length 5.08)
 				(name "~{SPI_ENB}"
 					(effects
@@ -2163,7 +1417,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -25.4 0)
+				(at -25.4 -7.62 0)
 				(length 5.08)
 				(name "P1_D8/RX_D4_N"
 					(effects
@@ -2181,7 +1435,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -20.32 0)
+				(at -25.4 -2.54 0)
 				(length 5.08)
 				(name "P1_D6/RX_D3_N"
 					(effects
@@ -2199,7 +1453,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -15.24 0)
+				(at -25.4 2.54 0)
 				(length 5.08)
 				(name "P1_D4/RX_D2_N"
 					(effects
@@ -2217,7 +1471,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -10.16 0)
+				(at -25.4 7.62 0)
 				(length 5.08)
 				(name "P1_D2/RX_D1_N"
 					(effects
@@ -2235,7 +1489,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -5.08 0)
+				(at -25.4 12.7 0)
 				(length 5.08)
 				(name "P1_D0/RX_D0_N"
 					(effects
@@ -2252,26 +1506,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -25.4 -76.2 0)
-				(length 5.08)
-				(name "VSSD"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "K12"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at 25.4 33.02 180)
+				(at 25.4 81.28 180)
 				(length 5.08)
 				(name "RX1C_N"
 					(effects
@@ -2288,44 +1524,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 -73.66 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "L2"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 -83.82 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "L3"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at -25.4 96.52 0)
+				(at 25.4 2.54 180)
 				(length 5.08)
 				(name "RBIAS"
 					(effects
@@ -2343,7 +1543,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 -50.8 180)
+				(at 25.4 -22.86 180)
 				(length 5.08)
 				(name "AUXADC"
 					(effects
@@ -2361,7 +1561,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 86.36 0)
+				(at -25.4 -25.4 0)
 				(length 5.08)
 				(name "SPI_DO"
 					(effects
@@ -2378,116 +1578,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 25.4 -86.36 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "L7"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 -88.9 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "L8"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 25.4 -91.44 180)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "L9"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -5.08 -104.14 90)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "L10"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -7.62 -104.14 90)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "L11"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -10.16 -104.14 90)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "L12"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at 25.4 40.64 180)
+				(at 25.4 93.98 180)
 				(length 5.08)
 				(name "RX1A_P"
 					(effects
@@ -2505,7 +1597,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 43.18 180)
+				(at 25.4 96.52 180)
 				(length 5.08)
 				(name "RX1A_N"
 					(effects
@@ -2522,26 +1614,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -12.7 -104.14 90)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "M4"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at 25.4 -25.4 180)
+				(at 25.4 58.42 180)
 				(length 5.08)
 				(name "TX_MON1"
 					(effects
@@ -2558,26 +1632,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -15.24 -104.14 90)
-				(length 5.08)
-				(name "VSSA"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "M6"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
 			(pin output line
-				(at 25.4 22.86 180)
+				(at 25.4 71.12 180)
 				(length 5.08)
 				(name "TX1A_P"
 					(effects
@@ -2595,7 +1651,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 25.4 180)
+				(at 25.4 73.66 180)
 				(length 5.08)
 				(name "TX1A_N"
 					(effects
@@ -2613,7 +1669,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 17.78 180)
+				(at 25.4 63.5 180)
 				(length 5.08)
 				(name "TX1B_P"
 					(effects
@@ -2631,7 +1687,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 20.32 180)
+				(at 25.4 66.04 180)
 				(length 5.08)
 				(name "TX1B_N"
 					(effects
@@ -2649,7 +1705,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 63.5 0)
+				(at -25.4 83.82 0)
 				(length 5.08)
 				(name "XTALP"
 					(effects
@@ -2667,7 +1723,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 66.04 0)
+				(at -25.4 86.36 0)
 				(length 5.08)
 				(name "XTALN"
 					(effects
@@ -2677,6 +1733,973 @@
 					)
 				)
 				(number "M12"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(symbol "AD9361BBCZ_2_0"
+			(rectangle
+				(start -20.32 99.06)
+				(end 20.32 20.32)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin power_in line
+				(at 25.4 48.26 180)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "A4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 50.8 180)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "A6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 96.52 180)
+				(length 5.08)
+				(name "VDDA1P1_TX_VCO"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "A11"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 55.88 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "B1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 58.42 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "B2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 96.52 0)
+				(length 5.08)
+				(name "VDD_GPO"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "B8"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 88.9 180)
+				(length 5.08)
+				(name "VDDA1P3_TX_LO"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "B9"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 83.82 180)
+				(length 5.08)
+				(name "VDDA1P3_TX_VCO_LDO"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "B10"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 25.4 60.96 180)
+				(length 5.08)
+				(name "TX_VCO_LDO_OUT"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "B11"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 45.72 180)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "B12"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 53.34 180)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 43.18 180)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C7"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 40.64 180)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C8"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 38.1 180)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C9"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 33.02 180)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C10"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 53.34 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C11"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 50.8 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C12"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 73.66 180)
+				(length 5.08)
+				(name "VDDA1P3_RX_RF"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "D2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 71.12 180)
+				(length 5.08)
+				(name "VDDA1P3_RX_TX"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "D3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 76.2 0)
+				(length 5.08)
+				(name "VSSD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "D12"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 86.36 180)
+				(length 5.08)
+				(name "VDDA1P3_RX_LO"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "E2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 66.04 180)
+				(length 5.08)
+				(name "VDDA1P3_TX_LO_BUFFER"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "E3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 81.28 180)
+				(length 5.08)
+				(name "VDDA1P3_RX_VCO_LDO"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "F2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 48.26 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "F3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 68.58 0)
+				(length 5.08)
+				(name "VSSD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "F7"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 81.28 0)
+				(length 5.08)
+				(name "VSSD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "F9"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 63.5 0)
+				(length 5.08)
+				(name "VSSD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "F11"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 91.44 0)
+				(length 5.08)
+				(name "VDDD1P3_DIG"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "F12"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 25.4 58.42 180)
+				(length 5.08)
+				(name "RX_VCO_LDO_OUT"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "G2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 93.98 180)
+				(length 5.08)
+				(name "VDDA1P1_RX_VCO"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "G3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 71.12 0)
+				(length 5.08)
+				(name "VSSD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "G12"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 45.72 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "H2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 43.18 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "H3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 40.64 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "H6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 66.04 0)
+				(length 5.08)
+				(name "VSSD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "H7"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 73.66 0)
+				(length 5.08)
+				(name "VSSD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "H10"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 86.36 0)
+				(length 5.08)
+				(name "VDD_INTERFACE"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "H12"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 30.48 180)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "J2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 76.2 180)
+				(length 5.08)
+				(name "VDDA1P3_RX_SYNTH"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "J3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 27.94 180)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "K2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 78.74 180)
+				(length 5.08)
+				(name "VDDA1P3_TX_SYNTH"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "K3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 68.58 180)
+				(length 5.08)
+				(name "VDDA1P3_BB"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "K4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 78.74 0)
+				(length 5.08)
+				(name "VSSD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "K12"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 35.56 180)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "L2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 25.4 180)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "L3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 25.4 22.86 180)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "L7"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 25.4 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "L8"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 22.86 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "L9"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 38.1 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "L10"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 35.56 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "L11"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 33.02 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "L12"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 30.48 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "M4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -25.4 27.94 0)
+				(length 5.08)
+				(name "VSSA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "M6"
 					(effects
 						(font
 							(size 1.016 1.016)
