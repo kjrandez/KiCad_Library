@@ -129,7 +129,7 @@
 		(symbol "AD9361BBCZ_1_0"
 			(rectangle
 				(start -20.32 99.06)
-				(end 20.32 -48.26)
+				(end 20.32 -44.45)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -139,7 +139,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 53.34 180)
+				(at 25.4 55.88 180)
 				(length 5.08)
 				(name "RX2A_N"
 					(effects
@@ -157,7 +157,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 50.8 180)
+				(at 25.4 53.34 180)
 				(length 5.08)
 				(name "RX2A_P"
 					(effects
@@ -175,7 +175,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 15.24 180)
+				(at 25.4 24.13 180)
 				(length 5.08)
 				(name "TX_MON2"
 					(effects
@@ -193,7 +193,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 30.48 180)
+				(at 25.4 36.83 180)
 				(length 5.08)
 				(name "TX2A_N"
 					(effects
@@ -211,7 +211,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 27.94 180)
+				(at 25.4 34.29 180)
 				(length 5.08)
 				(name "TX2A_P"
 					(effects
@@ -229,7 +229,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 22.86 180)
+				(at 25.4 30.48 180)
 				(length 5.08)
 				(name "TX2B_N"
 					(effects
@@ -247,7 +247,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 20.32 180)
+				(at 25.4 27.94 180)
 				(length 5.08)
 				(name "TX2B_P"
 					(effects
@@ -265,7 +265,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 10.16 180)
+				(at 25.4 16.51 180)
 				(length 5.08)
 				(name "TX_EXT_LO_IN"
 					(effects
@@ -283,7 +283,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -17.78 180)
+				(at 25.4 -8.89 180)
 				(length 5.08)
 				(name "AUXDAC1"
 					(effects
@@ -301,7 +301,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -12.7 180)
+				(at 25.4 -3.81 180)
 				(length 5.08)
 				(name "GPO_3"
 					(effects
@@ -319,7 +319,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -10.16 180)
+				(at 25.4 -1.27 180)
 				(length 5.08)
 				(name "GPO_2"
 					(effects
@@ -337,7 +337,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -7.62 180)
+				(at 25.4 1.27 180)
 				(length 5.08)
 				(name "GPO_1"
 					(effects
@@ -355,7 +355,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -5.08 180)
+				(at 25.4 3.81 180)
 				(length 5.08)
 				(name "GPO_0"
 					(effects
@@ -373,7 +373,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 35.56 180)
+				(at 25.4 40.64 180)
 				(length 5.08)
 				(name "RX2C_P"
 					(effects
@@ -391,7 +391,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -20.32 180)
+				(at 25.4 -11.43 180)
 				(length 5.08)
 				(name "AUXDAC2"
 					(effects
@@ -409,7 +409,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 -45.72 0)
+				(at 25.4 -41.91 180)
 				(length 5.08)
 				(name "TEST/EN"
 					(effects
@@ -427,7 +427,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 -33.02 0)
+				(at -25.4 -34.29 0)
 				(length 5.08)
 				(name "CTRL_IN0"
 					(effects
@@ -445,7 +445,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 -35.56 0)
+				(at -25.4 -36.83 0)
 				(length 5.08)
 				(name "CTRL_IN1"
 					(effects
@@ -463,7 +463,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 38.1 180)
+				(at 25.4 43.18 180)
 				(length 5.08)
 				(name "RX2C_N"
 					(effects
@@ -481,7 +481,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -27.94 180)
+				(at 25.4 -19.05 180)
 				(length 5.08)
 				(name "CTRL_OUT0"
 					(effects
@@ -499,7 +499,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 -40.64 0)
+				(at -25.4 -41.91 0)
 				(length 5.08)
 				(name "CTRL_IN3"
 					(effects
@@ -517,7 +517,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 -38.1 0)
+				(at -25.4 -39.37 0)
 				(length 5.08)
 				(name "CTRL_IN2"
 					(effects
@@ -535,7 +535,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 27.94 0)
+				(at -25.4 26.67 0)
 				(length 5.08)
 				(name "P0_D9/TX_D4_P"
 					(effects
@@ -553,7 +553,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 33.02 0)
+				(at -25.4 31.75 0)
 				(length 5.08)
 				(name "P0_D7/TX_D3_P"
 					(effects
@@ -571,7 +571,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 38.1 0)
+				(at -25.4 36.83 0)
 				(length 5.08)
 				(name "P0_D5/TX_D2_P"
 					(effects
@@ -589,7 +589,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 43.18 0)
+				(at -25.4 41.91 0)
 				(length 5.08)
 				(name "P0_D3/TX_D1_P"
 					(effects
@@ -607,7 +607,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 48.26 0)
+				(at -25.4 46.99 0)
 				(length 5.08)
 				(name "P0_D1/TX_D0_P"
 					(effects
@@ -625,7 +625,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 43.18 180)
+				(at 25.4 46.99 180)
 				(length 5.08)
 				(name "RX2B_P"
 					(effects
@@ -643,7 +643,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -30.48 180)
+				(at 25.4 -21.59 180)
 				(length 5.08)
 				(name "CTRL_OUT1"
 					(effects
@@ -661,7 +661,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -33.02 180)
+				(at 25.4 -24.13 180)
 				(length 5.08)
 				(name "CTRL_OUT2"
 					(effects
@@ -679,7 +679,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -35.56 180)
+				(at 25.4 -26.67 180)
 				(length 5.08)
 				(name "CTRL_OUT3"
 					(effects
@@ -697,7 +697,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 22.86 0)
+				(at -25.4 21.59 0)
 				(length 5.08)
 				(name "P0_D11/TX_D5_P"
 					(effects
@@ -715,7 +715,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 30.48 0)
+				(at -25.4 29.21 0)
 				(length 5.08)
 				(name "P0_D8/TX_D4_N"
 					(effects
@@ -733,7 +733,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 35.56 0)
+				(at -25.4 34.29 0)
 				(length 5.08)
 				(name "P0_D6/TX_D3_N"
 					(effects
@@ -751,7 +751,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 40.64 0)
+				(at -25.4 39.37 0)
 				(length 5.08)
 				(name "P0_D4/TX_D2_N"
 					(effects
@@ -769,7 +769,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 45.72 0)
+				(at -25.4 44.45 0)
 				(length 5.08)
 				(name "P0_D2/TX_D1_N"
 					(effects
@@ -787,7 +787,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 50.8 0)
+				(at -25.4 49.53 0)
 				(length 5.08)
 				(name "P0_D0/TX_D0_N"
 					(effects
@@ -805,7 +805,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 45.72 180)
+				(at 25.4 49.53 180)
 				(length 5.08)
 				(name "RX2B_N"
 					(effects
@@ -823,7 +823,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -43.18 180)
+				(at 25.4 -34.29 180)
 				(length 5.08)
 				(name "CTRL_OUT6"
 					(effects
@@ -841,7 +841,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -40.64 180)
+				(at 25.4 -31.75 180)
 				(length 5.08)
 				(name "CTRL_OUT5"
 					(effects
@@ -859,7 +859,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -38.1 180)
+				(at 25.4 -29.21 180)
 				(length 5.08)
 				(name "CTRL_OUT4"
 					(effects
@@ -877,7 +877,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 25.4 0)
+				(at -25.4 24.13 0)
 				(length 5.08)
 				(name "P0_D10/TX_D5_N"
 					(effects
@@ -913,7 +913,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 7.62 180)
+				(at 25.4 13.97 180)
 				(length 5.08)
 				(name "RX_EXT_LO_IN"
 					(effects
@@ -931,7 +931,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -45.72 180)
+				(at 25.4 -36.83 180)
 				(length 5.08)
 				(name "CTRL_OUT7"
 					(effects
@@ -949,7 +949,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 91.44 0)
+				(at -25.4 90.17 0)
 				(length 5.08)
 				(name "EN_AGC"
 					(effects
@@ -967,7 +967,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 93.98 0)
+				(at -25.4 92.71 0)
 				(length 5.08)
 				(name "ENABLE"
 					(effects
@@ -985,7 +985,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 15.24 0)
+				(at -25.4 13.97 0)
 				(length 5.08)
 				(name "RX_FRAME_N"
 					(effects
@@ -1003,7 +1003,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 17.78 0)
+				(at -25.4 16.51 0)
 				(length 5.08)
 				(name "RX_FRAME_P"
 					(effects
@@ -1021,7 +1021,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 55.88 0)
+				(at -25.4 54.61 0)
 				(length 5.08)
 				(name "TX_FRAME_P"
 					(effects
@@ -1057,7 +1057,7 @@
 				)
 			)
 			(pin input clock
-				(at -25.4 78.74 0)
+				(at -25.4 80.01 0)
 				(length 5.08)
 				(name "DATA_CLK_P"
 					(effects
@@ -1075,7 +1075,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 86.36 180)
+				(at 25.4 87.63 180)
 				(length 5.08)
 				(name "RX1B_P"
 					(effects
@@ -1093,7 +1093,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 60.96 0)
+				(at -25.4 59.69 0)
 				(length 5.08)
 				(name "TXNRX"
 					(effects
@@ -1129,7 +1129,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -15.24 0)
+				(at -25.4 -16.51 0)
 				(length 5.08)
 				(name "P1_D11/RX_D5_P"
 					(effects
@@ -1147,7 +1147,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 53.34 0)
+				(at -25.4 52.07 0)
 				(length 5.08)
 				(name "TX_FRAME_N"
 					(effects
@@ -1165,7 +1165,7 @@
 				)
 			)
 			(pin input clock
-				(at -25.4 76.2 0)
+				(at -25.4 77.47 0)
 				(length 5.08)
 				(name "DATA_CLK_N"
 					(effects
@@ -1183,7 +1183,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 88.9 180)
+				(at 25.4 90.17 180)
 				(length 5.08)
 				(name "RX1B_N"
 					(effects
@@ -1201,7 +1201,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 -22.86 0)
+				(at -25.4 -24.13 0)
 				(length 5.08)
 				(name "SPI_DI"
 					(effects
@@ -1219,7 +1219,7 @@
 				)
 			)
 			(pin input clock
-				(at -25.4 -27.94 0)
+				(at -25.4 -29.21 0)
 				(length 5.08)
 				(name "SPI_CLK"
 					(effects
@@ -1237,7 +1237,7 @@
 				)
 			)
 			(pin output clock
-				(at -25.4 68.58 0)
+				(at -25.4 67.31 0)
 				(length 5.08)
 				(name "CLK_OUT"
 					(effects
@@ -1255,7 +1255,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -12.7 0)
+				(at -25.4 -13.97 0)
 				(length 5.08)
 				(name "P1_D10/RX_D5_N"
 					(effects
@@ -1273,7 +1273,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -10.16 0)
+				(at -25.4 -11.43 0)
 				(length 5.08)
 				(name "P1_D9/RX_D4_P"
 					(effects
@@ -1291,7 +1291,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -5.08 0)
+				(at -25.4 -6.35 0)
 				(length 5.08)
 				(name "P1_D7/RX_D3_P"
 					(effects
@@ -1309,7 +1309,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 0 0)
+				(at -25.4 -1.27 0)
 				(length 5.08)
 				(name "P1_D5/RX_D2_P"
 					(effects
@@ -1327,7 +1327,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 5.08 0)
+				(at -25.4 3.81 0)
 				(length 5.08)
 				(name "P1_D3/RX_D1_P"
 					(effects
@@ -1345,7 +1345,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 10.16 0)
+				(at -25.4 8.89 0)
 				(length 5.08)
 				(name "P1_D1/RX_D0_P"
 					(effects
@@ -1363,7 +1363,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 78.74 180)
+				(at 25.4 81.28 180)
 				(length 5.08)
 				(name "RX1C_P"
 					(effects
@@ -1399,7 +1399,7 @@
 				)
 			)
 			(pin input line
-				(at -25.4 -20.32 0)
+				(at -25.4 -21.59 0)
 				(length 5.08)
 				(name "~{SPI_ENB}"
 					(effects
@@ -1417,7 +1417,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -7.62 0)
+				(at -25.4 -8.89 0)
 				(length 5.08)
 				(name "P1_D8/RX_D4_N"
 					(effects
@@ -1435,7 +1435,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -2.54 0)
+				(at -25.4 -3.81 0)
 				(length 5.08)
 				(name "P1_D6/RX_D3_N"
 					(effects
@@ -1453,7 +1453,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 2.54 0)
+				(at -25.4 1.27 0)
 				(length 5.08)
 				(name "P1_D4/RX_D2_N"
 					(effects
@@ -1471,7 +1471,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 7.62 0)
+				(at -25.4 6.35 0)
 				(length 5.08)
 				(name "P1_D2/RX_D1_N"
 					(effects
@@ -1489,7 +1489,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 12.7 0)
+				(at -25.4 11.43 0)
 				(length 5.08)
 				(name "P1_D0/RX_D0_N"
 					(effects
@@ -1507,7 +1507,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 81.28 180)
+				(at 25.4 83.82 180)
 				(length 5.08)
 				(name "RX1C_N"
 					(effects
@@ -1525,7 +1525,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 2.54 180)
+				(at 25.4 11.43 180)
 				(length 5.08)
 				(name "RBIAS"
 					(effects
@@ -1543,7 +1543,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 -22.86 180)
+				(at 25.4 -13.97 180)
 				(length 5.08)
 				(name "AUXADC"
 					(effects
@@ -1561,7 +1561,7 @@
 				)
 			)
 			(pin output line
-				(at -25.4 -25.4 0)
+				(at -25.4 -26.67 0)
 				(length 5.08)
 				(name "SPI_DO"
 					(effects
@@ -1615,7 +1615,7 @@
 				)
 			)
 			(pin input line
-				(at 25.4 58.42 180)
+				(at 25.4 64.77 180)
 				(length 5.08)
 				(name "TX_MON1"
 					(effects
@@ -1633,7 +1633,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 71.12 180)
+				(at 25.4 74.93 180)
 				(length 5.08)
 				(name "TX1A_P"
 					(effects
@@ -1651,7 +1651,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 73.66 180)
+				(at 25.4 77.47 180)
 				(length 5.08)
 				(name "TX1A_N"
 					(effects
@@ -1669,7 +1669,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 63.5 180)
+				(at 25.4 68.58 180)
 				(length 5.08)
 				(name "TX1B_P"
 					(effects
@@ -1687,7 +1687,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 66.04 180)
+				(at 25.4 71.12 180)
 				(length 5.08)
 				(name "TX1B_N"
 					(effects
@@ -5761,6 +5761,749 @@
 							(size 1.016 1.016)
 						)
 					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "TCM1-63AX+"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "T"
+			(at -5.0887 4.4526 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "TCM1-63AX+"
+			(at -8.128 -9.398 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "TCM1-63AX_:XFMR_TCM1-63AX_"
+			(at 0.508 16.764 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TCM1-63AX__Mini-Circuits.pdf"
+			(at 0.508 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "Audio Transformers / Signal Transformers 1:1 CORE & WIRE Transformer, 10 - 6000 MHz, 50 ohms"
+			(at 14.732 11.938 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TCM1-63AX__Mini-Circuits.pdf"
+			(at 1.778 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Mini-Circuits"
+			(at -0.762 7.112 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TCM1-63AX+"
+			(at -0.508 9.398 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "SMD-6 Mini-Circuits"
+			(at 0 20.828 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TCM1-63AX+/Mini-Circuits/view-part/"
+			(at 1.27 14.478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(symbol "TCM1-63AX+_0_0"
+			(circle
+				(center -14.224 3.7465)
+				(radius 0.2)
+				(stroke
+					(width 0.7)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -12.7 2.54) (xy -12.7 2.2225)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -12.7 -2.54) (xy -12.7 -2.2225)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -10.16 2.2225)
+				(mid -11.43 0.958)
+				(end -12.7 2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -12.7 -2.2225)
+				(mid -11.43 -0.958)
+				(end -10.16 -2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -10.16 -5.0855)
+				(mid -11.43 -6.35)
+				(end -12.7 -5.0855)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 2.2225)
+				(mid -8.89 0.958)
+				(end -10.16 2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -10.16 -2.2225)
+				(mid -8.89 -0.958)
+				(end -7.62 -2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 -5.0855)
+				(mid -8.89 -6.35)
+				(end -10.16 -5.0855)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -5.08 2.2225)
+				(mid -6.35 0.958)
+				(end -7.62 2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 -2.2225)
+				(mid -6.35 -0.958)
+				(end -5.08 -2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -5.08 -5.0855)
+				(mid -6.35 -6.35)
+				(end -7.62 -5.0855)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -2.54 2.2225)
+				(mid -3.81 0.958)
+				(end -5.08 2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -5.08 -2.2225)
+				(mid -3.81 -0.958)
+				(end -2.54 -2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -2.54 -5.0855)
+				(mid -3.81 -6.35)
+				(end -5.08 -5.0855)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 2.54) (xy -2.54 2.2225)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 2.54) (xy 0 2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -2.54) (xy -2.54 -2.2225)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -2.54) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -4.768) (xy -2.54 -5.0855)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -4.768) (xy 0 -4.768)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 2.2225)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 -2.2225)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -4.768) (xy 0 -5.0855)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 2.54 2.2225)
+				(mid 1.27 0.958)
+				(end 0 2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 -2.2225)
+				(mid 1.27 -0.958)
+				(end 2.54 -2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 2.54 -5.0855)
+				(mid 1.27 -6.35)
+				(end 0 -5.0855)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 5.08 2.2225)
+				(mid 3.81 0.958)
+				(end 2.54 2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 2.54 -2.2225)
+				(mid 3.81 -0.958)
+				(end 5.08 -2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 5.08 -5.0855)
+				(mid 3.81 -6.35)
+				(end 2.54 -5.0855)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 7.62 2.2225)
+				(mid 6.35 0.958)
+				(end 5.08 2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 5.08 -2.2225)
+				(mid 6.35 -0.958)
+				(end 7.62 -2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 7.62 -5.0855)
+				(mid 6.35 -6.35)
+				(end 5.08 -5.0855)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 10.16 2.2225)
+				(mid 8.89 0.958)
+				(end 7.62 2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 7.62 -2.2225)
+				(mid 8.89 -0.958)
+				(end 10.16 -2.2225)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 10.16 -5.0855)
+				(mid 8.89 -6.35)
+				(end 7.62 -5.0855)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.16 2.54) (xy 10.16 2.2225)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.16 -2.54) (xy 10.16 -2.2225)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 11.176 4.0005)
+				(radius 0.2)
+				(stroke
+					(width 0.7)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -17.78 -7.62 0)
+				(length 5.08)
+				(name ""
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -17.78 -2.54 0)
+				(length 5.08)
+				(name ""
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -17.78 2.54 0)
+				(length 5.08)
+				(name ""
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.24 -2.54 180)
+				(length 5.08)
+				(name ""
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.24 -7.62 180)
+				(length 5.08)
+				(name ""
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.24 2.54 180)
+				(length 5.08)
+				(name ""
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TCM1-63AX+_0_1"
+			(polyline
+				(pts
+					(xy -12.7 -5.08) (xy -13.97 -5.08) (xy -13.97 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.16 -5.08) (xy 11.43 -5.08)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 11.43 -5.08) (xy 11.43 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 		)
